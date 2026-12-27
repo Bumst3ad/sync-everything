@@ -1,0 +1,10 @@
+[package]
+name = "sync-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sync-core.workspace = true
+sync-platform.workspace = true
+clap.workspace = true

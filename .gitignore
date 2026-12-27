@@ -1,0 +1,3 @@
+/target
+*.sync-everything.bak
+.DS_Store
